@@ -3,8 +3,8 @@ klinik Antrian Mini
 ## Anggota Kelompok
 1. [Shofi ayyub (2402310120)]
 2. [Nadya Farhanah Awwaliyah (2402310136)]
-3. [Moh Vicky Ardianyah (2402310106)]
-4. [Moh Arinal Haq (2402310128)]
+3. [Moh Vicky Ardianyah (2402310128)]
+4. [Moh Arinal Haq (2402310106)]
 
 ---
 
